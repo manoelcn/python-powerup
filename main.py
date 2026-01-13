@@ -11,6 +11,9 @@ pyautogui.PAUSE = 0.5
 
 link = 'https://dlp.hashtagtreinamentos.com/python/intensivao/login'
 
+# importar base de dados
+table = pd.read_csv('produtos.csv')
+
 # abrir o sistema
 pyautogui.press('win')
 pyautogui.write('chrome')
